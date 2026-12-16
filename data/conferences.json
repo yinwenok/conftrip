@@ -1,16 +1,16 @@
 {
   "meta": {
     "version": "0.2.0",
-    "last_updated": "2026-11-23T12:39:28Z",
+    "last_updated": "2026-12-14T19:13:58Z",
     "description": "AI top conference data — venues, deadlines, and dates",
     "data_source": "manually curated",
-    "last_ai_run": "2026-11-23T12:39:28Z",
+    "last_ai_run": "2026-12-14T19:13:58Z",
     "ai_run_summary": {
       "archived": 1,
       "created": 1,
-      "queried": 6,
-      "skipped": 9,
-      "updated": 4
+      "queried": 5,
+      "skipped": 8,
+      "updated": 0
     }
   },
   "conferences": [
@@ -181,7 +181,7 @@
         },
         {
           "year": 2026,
-          "type": "upcoming",
+          "type": "history",
           "city": "Sydney",
           "country": "Australia",
           "continent": "Oceania",
@@ -204,6 +204,21 @@
           "notification_date": "2026-09-24",
           "start_date": "2026-12-06",
           "end_date": "2026-12-12"
+        },
+        {
+          "year": 2027,
+          "type": "upcoming",
+          "city": null,
+          "country": null,
+          "continent": null,
+          "venue": null,
+          "url": null,
+          "abstract_ddl": [],
+          "paper_ddl": [],
+          "notification_date": null,
+          "camera_ready": null,
+          "start_date": null,
+          "end_date": null
         }
       ]
     },
