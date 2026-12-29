@@ -1,16 +1,16 @@
 {
   "meta": {
     "version": "0.2.0",
-    "last_updated": "2026-12-14T19:13:58Z",
+    "last_updated": "2026-12-28T11:29:53Z",
     "description": "AI top conference data — venues, deadlines, and dates",
     "data_source": "manually curated",
-    "last_ai_run": "2026-12-14T19:13:58Z",
+    "last_ai_run": "2026-12-28T11:29:53Z",
     "ai_run_summary": {
-      "archived": 1,
-      "created": 1,
+      "archived": 0,
+      "created": 0,
       "queried": 5,
-      "skipped": 8,
-      "updated": 0
+      "skipped": 9,
+      "updated": 2
     }
   },
   "conferences": [
@@ -732,10 +732,22 @@
           "continent": "Asia",
           "venue": "Hong Kong Convention and Exhibition Centre",
           "url": "https://iccv.thecvf.com",
-          "abstract_ddl": [],
-          "paper_ddl": [],
-          "notification_date": null,
-          "camera_ready": null,
+          "abstract_ddl": [
+            {
+              "date": "2027-03-04",
+              "timezone": "Etc/GMT+12",
+              "note": "Paper Enrollment Deadline (Anywhere on Earth)"
+            }
+          ],
+          "paper_ddl": [
+            {
+              "date": "2027-03-11",
+              "timezone": "Etc/GMT+12",
+              "note": "Submission Deadline (Anywhere on Earth)"
+            }
+          ],
+          "notification_date": "2027-06-09",
+          "camera_ready": "2027-07-09",
           "start_date": "2027-10-02",
           "end_date": "2027-10-08"
         }
@@ -846,7 +858,7 @@
           "country": null,
           "continent": null,
           "venue": null,
-          "url": null,
+          "url": "https://eccv.ecva.net",
           "abstract_ddl": [],
           "paper_ddl": [],
           "notification_date": null,
